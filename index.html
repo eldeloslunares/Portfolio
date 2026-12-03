@@ -1,54 +1,48 @@
 <!DOCTYPE html>
 <html lang="es">
-  <head> <!-- Contenedor de no se incluye, como palabras clave y descripción -->
+  <head> <!-- ============== PAGE HEAD CONTENT ============== -->
     <meta name="author" content="Juan Espinosa">
+    <meta name="description" content="Bienvenido a mi portafolio fotográfico, mi nombre es Juan Espinosa y me puedes encontrar en instagram como @eldeloslunares__">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Test App</title>
+
+    <link rel="icon" type="image/png" href="assets/favicon-j.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon-j.png">
+
+    <title>Juan Espinosa - Portafolio</title>
   </head>
   <body>
-    <h1>Hola, mundo!</h1>
-    <h2>Subtitulo 1</h2>
-    <h3>Subtitulo 2</h3>
-    <p>Este es un párrafo de ejemplo en HTML.</p>
-    <div id="homeDashboard" class="view-section active">
-      <!-- Contenido del dashboard -->
-       <header class="home-header">
-        <h1>Bienvenido al Dashboard</h1>
-      </header>
-    </div>
+    <!-- === ENCABEZADO === -->
+    <header class="Top header">
+      <div class="navbar-content">
+        <!-- Logo / Botón de inicio -->
+        <a href="#inicio" data-route="inicio" class="main-page-button"> Juan Espinosa </a>
 
-    <p>Instrucciones para la vida:</p>
-    <ul class="instructions-list">
-      <li>Aprender algo nuevo cada día.</li>
-      <li>Ser amable con los demás.</li>
-      <li>Practicar la gratitud.</li>
-      <li>Establecer metas y trabajar hacia ellas.</li>
-    </ul>
+        <!-- Barra de navegación / Escritorio -->
+        <nav aria-label="Navegación principal">
+          <a href="#inicio" data-route="inicio" class="nav-link"> Inicio </a>
+          <a href="#sobre-mi" data-route="sobre-mi" class="nav-link"> Sobre mí </a>
+          <a href="#portafolio" data-route="portafolio" class="nav-link"> Portafolio </a>
+          <a href="#contacto" data-route="contacto" class="nav-link"> Contacto </a>
+        </nav>
+      </div>
+      
+    </header>
 
-    <img src="images/icon-512.png" alt="Imagen de ejemplo" width="150" height="150">
+    <!-- ============== MAIN CONTENT AREA ============== -->
+    <main id="app-main" class="main content area">
+      <!-- === SECTION 1: INICIO (HOME) === -->
+      <section id="home-section" class="active-section" aria-label="Inicio">
+        <p>Ahora estamos en la página de inicio</p>
+      </section>
 
-    <p class="text1">prueba <strong>prueba</strong> prueba prueba prueba prueba prueba prueba prueba
-      prueba prueba prueba prueba prueba prueba prueba</p>
-
-    <p class="text2">prueba prueba prueba prueba prueba prueba prueba prueba prueba prueba
-      prueba prueba prueba prueba prueba prueba</p>
-
-    <a href="https://eldeloslunares.mypixieset.com/" title="Mi propia página">
-      <h2>Página web eldeloslunares</h2>  
-    </a> <br />
-
-    <label for="disabled-input">Este campo está desactivado</label>
-    <input id="disabled-input" type="text" disabled="disabled" />
-    <br />
-
-    <label for="number-input">Este campo es para ingresar números: </label>
-    <input id="number-input" type="number" placeholder="Ingresar número" />
-    <br />
-
-    <label for="text-input">Este campo es para ingresar texto: </label>
-    <input id="text-input" type="text" placeholder="Ingresar texto" />
-    <br />
+      <!-- === SECTION 2: SOBRE MÍ (ABOUT ME) === -->
+      <section id="about-section" class="active-section" aria-label="Sobre mí">
+        <p>Ahora estamos en la página sobre mi</p>
+      </section>
+    </main>
+    
+    <p>Este es un parrafo de prueba debajo del encabezado</p>
 
   </body>
 </html>
