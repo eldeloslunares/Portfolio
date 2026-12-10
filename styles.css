@@ -1,0 +1,29 @@
+html {
+  background-color: #202020;
+}
+
+h1 {
+    color: gold;
+    font-size: 40px;
+    font-family: "Google Sans", sans-serif;
+    font-optical-sizing: auto;
+    /*Weight 400-700*/
+    font-weight: 700;
+    font-style: normal;
+    font-variation-settings:
+    /*Grade -50 - 200*/
+        "GRAD" 0;
+}
+
+p {
+    color: whitesmoke;
+    font-size: 15px;
+    font-family: "Google Sans", sans-serif;
+    font-optical-sizing: auto;
+    /*Weight 400-700*/
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+    /*Grade -50 - 200*/
+        "GRAD" 0;
+}
