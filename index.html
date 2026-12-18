@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#141414" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Juan Espinosa" />
+  <meta name="description" content="Portafolio fotográfico de Juan Espinosa (@eldeloslunares_). Archivo visual de arquitectura, urbano, naturaleza y paisaje." />
+
+  <title>Juan Espinosa — Archivo Fotográfico</title>
+
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg" />
+  <link rel="apple-touch-icon" href="./assets/icons/apple-touch-icon.png" />
+
+  <!-- Tipografías del estilo @personal: Newsreader (700/400) y Plus Jakarta Sans (400) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,700;1,6..72,400&family=Plus+Jakarta+Sans:wght@400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Navegación principal fija -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#inicio" class="brand" data-route="inicio" aria-label="Juan Espinosa, ir al inicio">
+        <span class="brand-name">JUAN ESPINOSA</span>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-sub">ARCHIVO &amp; CUADERNO</span>
+      </a>
+
+      <!-- Navegación de escritorio -->
+      <nav class="desktop-nav" aria-label="Navegación principal">
+        <a href="#inicio" class="nav-link" data-route="inicio">Inicio</a>
+        <a href="#sobre-mi" class="nav-link" data-route="sobre-mi">Sobre mí</a>
+
+        <div class="nav-dropdown" id="portfolioDropdown">
+          <button type="button" class="nav-link dropdown-trigger" id="dropdownTrigger" aria-expanded="false" aria-haspopup="true">
+            Portafolio
+            <svg class="chevron" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+              <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="dropdown-menu" role="menu">
+            <a href="#portafolio" class="dropdown-item" role="menuitem" data-route="portafolio">Ver todos los capítulos</a>
+            <div class="dropdown-sep" role="separator"></div>
+            <a href="#arquitectura" class="dropdown-item" role="menuitem" data-route="arquitectura">Arquitectura</a>
+            <a href="#urbano" class="dropdown-item" role="menuitem" data-route="urbano">Urbano</a>
+            <a href="#naturaleza" class="dropdown-item" role="menuitem" data-route="naturaleza">Naturaleza</a>
+            <a href="#paisaje" class="dropdown-item" role="menuitem" data-route="paisaje">Paisaje</a>
+          </div>
+        </div>
+
+        <a href="#contacto" class="nav-link" data-route="contacto">Contacto</a>
+        <span class="nav-date" aria-hidden="true">2026</span>
+      </nav>
+
+      <!-- Botón de menú móvil -->
+      <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileDrawer">
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Cajón de navegación móvil -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Navegación móvil">
+      <a href="#inicio" class="mobile-link" data-route="inicio">Inicio</a>
+      <a href="#sobre-mi" class="mobile-link" data-route="sobre-mi">Sobre mí</a>
+
+      <div class="mobile-submenu-group">
+        <button type="button" class="mobile-link mobile-submenu-toggle" id="mobileSubmenuToggle" aria-expanded="true">
+          <span>Portafolio</span>
+          <svg class="chevron" width="14" height="14" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+            <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <div class="mobile-submenu" id="mobileSubmenu">
+          <a href="#portafolio" class="mobile-sublink" data-route="portafolio">Todos los capítulos</a>
+          <a href="#arquitectura" class="mobile-sublink" data-route="arquitectura">Arquitectura</a>
+          <a href="#urbano" class="mobile-sublink" data-route="urbano">Urbano</a>
+          <a href="#naturaleza" class="mobile-sublink" data-route="naturaleza">Naturaleza</a>
+          <a href="#paisaje" class="mobile-sublink" data-route="paisaje">Paisaje</a>
+        </div>
+      </div>
+
+      <a href="#contacto" class="mobile-link" data-route="contacto">Contacto</a>
+
+      <div class="mobile-drawer-footer">
+        <a href="https://instagram.com/eldeloslunares_" target="_blank" rel="noopener noreferrer" class="instagram-link">
+          @eldeloslunares_
+        </a>
+        <span class="drawer-meta">Cartagena — Santiago // 2026</span>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Contenedor principal de vistas -->
+  <main id="app" class="app-main" tabindex="-1"></main>
+
+  <!-- Pie de página -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <span class="footer-copy">2026 JUAN ESPINOSA</span>
+        <span class="footer-sep" aria-hidden="true">/</span>
+        <a href="https://instagram.com/eldeloslunares_" target="_blank" rel="noopener noreferrer" class="footer-link">
+          Instagram @eldeloslunares_
+        </a>
+      </div>
+      <button type="button" class="back-to-top" id="backToTop" aria-label="Volver arriba">
+        Volver arriba
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+          <path d="M7 11.5V2.5M7 2.5L3 6.5M7 2.5L11 6.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </div>
+  </footer>
+
+  <!-- Visor Lightbox en pantalla completa con soporte táctil (swipe) -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Visor de fotografía">
+    <div class="lightbox-topbar">
+      <div class="lightbox-counter" id="lightboxCounter">01 / 04</div>
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Cerrar visor">
+        Cerrar
+      </button>
+    </div>
+
+    <div class="lightbox-stage" id="lightboxStage">
+      <button type="button" class="lightbox-nav prev" id="lightboxPrev" aria-label="Fotografía anterior">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M12.5 4.5L7 10L12.5 15.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+
+      <figure class="lightbox-figure">
+        <img src="" alt="" id="lightboxImg" />
+        <figcaption class="lightbox-caption">
+          <span class="lightbox-title" id="lightboxTitle"></span>
+          <span class="lightbox-meta" id="lightboxMeta"></span>
+        </figcaption>
+      </figure>
+
+      <button type="button" class="lightbox-nav next" id="lightboxNext" aria-label="Fotografía siguiente">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M7.5 4.5L13 10L7.5 15.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
