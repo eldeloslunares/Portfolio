@@ -1,279 +1,158 @@
 <!DOCTYPE html>
 <html lang="es">
-  <head> <!-- ============== PAGE HEAD CONTENT ============== -->
-    <meta name="author" content="Juan Espinosa">
-    <meta name="description" content="Bienvenido a mi portafolio fotográfico, mi nombre es Juan Espinosa y me puedes encontrar en instagram como @eldeloslunares__">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#141414" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Juan Espinosa" />
+  <meta name="description" content="Portafolio fotográfico de Juan Espinosa (@eldeloslunares_). Archivo visual de arquitectura, urbano, naturaleza y paisaje." />
 
-    <!-- CSS - JSON - JavaScript -->
-    <link rel="stylesheet" href="styles.css">
-    <link rel="manifest" href="manifest.json">
-    <script src="app.js" defer></script>
+  <title>Juan Espinosa — Archivo Fotográfico</title>
 
-    <link rel="icon" type="image/png" href="assets/favicon-j.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon-j.png">
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg" />
+  <link rel="apple-touch-icon" href="./assets/icons/apple-touch-icon.png" />
 
-    <title>Juan Espinosa - Portafolio</title>
+  <!-- Tipografías del estilo @personal: Newsreader (700/400) y Plus Jakarta Sans (400) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,700;1,6..72,400&family=Plus+Jakarta+Sans:wght@400&display=swap" rel="stylesheet" />
 
-    <!-- Font - Google Sans -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght,GRAD@0,17..18,400..700,-50..200;1,17..18,400..700,-50..200&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Navegación principal fija -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#inicio" class="brand" data-route="inicio" aria-label="Juan Espinosa, ir al inicio">
+        <span class="brand-name">JUAN ESPINOSA</span>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-sub">ARCHIVO &amp; CUADERNO</span>
+      </a>
 
-  </head>
-  <body>
-    <!-- === ENCABEZADO === -->
-    <header class="Top header">
-      <div class="navbar-content">
-        <!-- Logo / Botón de inicio -->
-        <a href="#inicio" data-route="inicio" class="main-page-button"> Juan Espinosa </a>
+      <!-- Navegación de escritorio -->
+      <nav class="desktop-nav" aria-label="Navegación principal">
+        <a href="#inicio" class="nav-link" data-route="inicio">Inicio</a>
+        <a href="#sobre-mi" class="nav-link" data-route="sobre-mi">Sobre mí</a>
 
-        <!-- Barra de navegación / Escritorio -->
-        <nav aria-label="Navegación principal">
-          <a href="#inicio" data-route="inicio" class="nav-link"> Inicio </a>
-          <a href="#sobre-mi" data-route="sobre-mi" class="nav-link"> Sobre mí </a>
-          <a href="#portafolio" data-route="portafolio" class="nav-link"> Portafolio </a>
-          <a href="#contacto" data-route="contacto" class="nav-link"> Contacto </a>
-        </nav>
+        <div class="nav-dropdown" id="portfolioDropdown">
+          <button type="button" class="nav-link dropdown-trigger" id="dropdownTrigger" aria-expanded="false" aria-haspopup="true">
+            Portafolio
+            <svg class="chevron" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+              <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="dropdown-menu" role="menu">
+            <a href="#portafolio" class="dropdown-item" role="menuitem" data-route="portafolio">Ver todos los capítulos</a>
+            <div class="dropdown-sep" role="separator"></div>
+            <a href="#arquitectura" class="dropdown-item" role="menuitem" data-route="arquitectura">Arquitectura</a>
+            <a href="#urbano" class="dropdown-item" role="menuitem" data-route="urbano">Urbano</a>
+            <a href="#naturaleza" class="dropdown-item" role="menuitem" data-route="naturaleza">Naturaleza</a>
+            <a href="#paisaje" class="dropdown-item" role="menuitem" data-route="paisaje">Paisaje</a>
+          </div>
+        </div>
+
+        <a href="#contacto" class="nav-link" data-route="contacto">Contacto</a>
+        <span class="nav-date" aria-hidden="true">2026</span>
+      </nav>
+
+      <!-- Botón de menú móvil -->
+      <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileDrawer">
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Cajón de navegación móvil -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Navegación móvil">
+      <a href="#inicio" class="mobile-link" data-route="inicio">Inicio</a>
+      <a href="#sobre-mi" class="mobile-link" data-route="sobre-mi">Sobre mí</a>
+
+      <div class="mobile-submenu-group">
+        <button type="button" class="mobile-link mobile-submenu-toggle" id="mobileSubmenuToggle" aria-expanded="true">
+          <span>Portafolio</span>
+          <svg class="chevron" width="14" height="14" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+            <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <div class="mobile-submenu" id="mobileSubmenu">
+          <a href="#portafolio" class="mobile-sublink" data-route="portafolio">Todos los capítulos</a>
+          <a href="#arquitectura" class="mobile-sublink" data-route="arquitectura">Arquitectura</a>
+          <a href="#urbano" class="mobile-sublink" data-route="urbano">Urbano</a>
+          <a href="#naturaleza" class="mobile-sublink" data-route="naturaleza">Naturaleza</a>
+          <a href="#paisaje" class="mobile-sublink" data-route="paisaje">Paisaje</a>
+        </div>
       </div>
-      
-    </header>
 
-    <!-- ============== MAIN CONTENT AREA ============== -->
-    <main id="app-main" class="main content area">
-      <!-- === SECTION 1: INICIO (HOME) === -->
-      <section id="home-section" class="active-section" aria-label="Inicio">
+      <a href="#contacto" class="mobile-link" data-route="contacto">Contacto</a>
 
-        <div class="Portada">
-          <!-- Aquí va la primera imagen de fondo -->
-          <!-- Aquí va el degradado negro -->
-          <div> <!--Agregar degradado--> </div>
-          <div> <!-- Aquí se define la zona que ocupa el texto -->
-            <div> <!-- Aquí se contiene el texto del recuadro -->
-              <h1>Geometría, luz y un segundo de silencio.</h1>
-              <p>Bienvenido/a a mi archivo fotográfico.</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Presentación -->
-        <div class="Presentación">
-          <div>
-            <h2>ME PRESENTO</h2>
-            <p>Soy Juan Espinosa, fotógrafo colombiano radicado en Chile. Este espacio es mi archivo personal: una búsqueda constante de geometría,
-              patrones y momentos cotidianos que hablan por sí solos.
-            </p>
-
-            <p>Mi relación con la fotografía comenzó en pandemia, durante mis años de universidad. Lo que empezó como una curiosidad intuitiva hacia las artes,
-            se transformó de manera autodidacta en mi forma favorita de observar el mundo.
-            </p>
-
-            <p>Nacido en Cartagena de Indias y hoy recorriendo las calles de Chile, disparo buscando ese punto exacto donde la luz del momento y la estructura se encuentran.
-            Si al recorrer esta galería sientes una pausa o un poco de satisfacción visual, el objetivo está cumplido.
-            </p>
-          </div>
-        </div>
-        
-        <!-- Dentrás del lente -->
-        <div>
-          <div>
-            <h2>Detrás del lente</h2>
-            <blockquote class="Gsans">“Me obsesiona encontrar patrones y figuras que jueguen entre sí. La arquitectura y la calle siempre están componiendo cuadros; mi trabajo es simplemente detenerme a verlos.”</blockquote>
-          </div>
-
-          <div> <!-- Botón "Sobre mí" -->
-            <button type="button" data-route="sobre-mi" class="btn-arch">
-              Leer más
-            </button>
-          </div>
-        </div>
-
-        <!-- Portafolio -->
-        <div>
-          <div>
-            <h2>Portafolio</h2>
-            <p>A veces, toda una historia cabe en una línea, una sombra y un segundo de silencio.</p>
-          </div>
-
-          <div> <!-- Botón "Ver Portafolio" -->
-            <button type="button" data-route="portafolio" class="btn-arch">
-              Ver portafolio
-            </button>
-          </div>
-        </div>
-
-        <!-- 4 Columnas - Grilla categorias -->
-        <div>
-          <!-- Arquitectura -->
-          <div>
-              <h3 class="text-gallery">Arquitectura</h3>
-              <span class="text-gallery-more">Ver galería</span>
-          </div>
-          <!-- Urbano -->
-          <div>
-              <h3 class="text-gallery">Urbano</h3>
-              <span class="text-gallery-more">Ver galería</span>
-          </div>
-          <!-- Naturaleza -->
-          <div>
-              <h3 class="text-gallery">Naturaleza</h3>
-              <span class="text-gallery-more">Ver galería</span>
-          </div>
-          <!-- Paisaje -->
-          <div>
-              <h3 class="text-gallery">Paisaje</h3>
-              <span class="text-gallery-more">Ver galería</span>
-          </div>
-        </div>
-
-        <div>
-          <div>
-            <h2>¡Conversemos!</h2>
-            <p>Si alguna fotografía resonó contigo, tienes en mente una colaboración creativa o simplemente quieres saludar, mi bandeja siempre está abierta.</p>
-          </div>
-          <div>
-            <button type="button" data-route="contacto" class="btn-arch">Contáctame</button>
-          </div>
-        </div>
-        
-      </section>
-
-      <!-- === SECTION 2: SOBRE MÍ (ABOUT ME) === -->
-      <section id="about-section" class="active-section" aria-label="Sobre mí">
-        <div>
-         <h1>Sobre mí</h1>
-         
-         <div>
-          <p>Soy colombiano, nacido en Cartagena de Indias, y actualmente vivo en Chile. Mi acercamiento a la fotografía no vino desde una academia, sino desde la curiosidad: en plena pandemia,
-            mientras estudiaba en la universidad, empecé a notar una inclinación muy fuerte hacia lo visual y las artes. Comencé fotografiando arquitectura, aprendiendo a mi ritmo y de forma autodidacta,
-            hasta que la cámara dejó de ser un pasatiempo para convertirse en una necesidad creativa.
-          </p>
-          <p>
-            Hoy mi mirada se mueve principalmente entre la fotografía arquitectónica y la de calle. Más que buscar una foto perfecta, persigo esa sensación de satisfacción visual que aparece al encontrar
-            el balance entre la geometría y la luz: esos patrones inesperados, las figuras que conversan entre sí o las escenas urbanas donde el entorno y las personas crean una historia sin palabras.
-          </p>
-          <p>
-            Este espacio es mi carta de presentación y un archivo vivo de cómo observo el mundo. Si al recorrerlo encuentras una pausa o un detalle que te haga detenerte, el objetivo está cumplido.
-          </p>
-         </div>
-         
-         <div>
-          <button type="button" data-route="portafolio" class="btn-arch">Explorar mi trabajo</button>
-         </div>
-        </div>
-
-        <div>
-          <div>
-            <h2>¡Conversemos!</h2>
-            <p>Si alguna fotografía resonó contigo, tienes en mente una colaboración creativa o simplemente quieres saludar, mi bandeja siempre está abierta.</p>
-          </div>
-          <div>
-            <button type="button" data-route="contacto" class="btn-arch">Contáctame</button>
-          </div>
-        </div>
-      </section>
-
-      <!-- === SECTION 3: PORTAFOLIO (PORTFOLIO) === -->
-      <section>
-        <div>
-          <h1>Mi trabajo</h1>
-          <p>La fotografía se ha convertido en mi manera de ordenar el mundo y prestar atención a lo que normalmente pasa desapercibido. En este espacio he dividido mi mirada en cuatro
-            capítulos — arquitectura, urbano, naturaleza y paisaje — que reflejan cómo me relaciono con los lugares que habito y recorro. En cada disparo persigo el mismo equilibrio: ese punto preciso donde
-            la geometría, los patrones y la luz del momento conversan entre sí hasta crear una escena que habla por sí sola.
-          </p>
-        </div>
-
-        <div>
-          <div>
-            <h2>Arquitectura</h2>
-            <p>Líneas, volúmenes y sombras que transforman la estructura en geometría.</p>
-          </div>
-          <button type="button" data-route="arquitectura">Ver galería</button>
-        </div>
-
-        <div>
-          <div>
-            <h2>Urbano</h2>
-            <p>La ciudad en movimiento, sus pausas y las historias espontáneas de la calle.</p>
-          </div>
-          <button type="button" data-route="urbano">Ver galería</button>
-        </div>
-
-        <div>
-          <div>
-            <h2>Naturaleza</h2>
-            <p>Una mirada cercana hacia lo orgánico, sus texturas y la luz silenciosa.</p>
-          </div>
-          <button type="button" data-route="naturaleza">Ver galería</button>
-        </div>
-
-        <div>
-          <div>
-            <h2>Paisaje</h2>
-            <p>Amplitud, atmósfera y los instantes en que la luz redefine el horizonte.</p>
-          </div>
-          <button type="button" data-route="paisaje">Ver galería</button>
-        </div>
-
-        <div>
-          <div>
-            <h2>Sigamos en contacto</h2>
-            <p>Este archivo está en constante movimiento y siempre abierto a nuevas perspectivas. Si te gustaría intercambiar ideas o construir algún proyecto visual juntos, conversemos.</p>
-          </div>
-          <div>
-            <button type="button" data-route="contacto" class="btn-arch">Contáctame</button>
-          </div>
-        </div>
-
-      </section>
-
-      <!-- === SECTION 5: CONTACTO (CONTACT) === -->
-      <section>
-        <div>
-          <div>
-            <span>Instagram</span>
-            <a href="https://instagram.com/eldeloslunares__">@eldeloslunares__</a>
-          </div>
-          <div>
-            <span>Ubicación</span>
-            <span>Santiago, Chile</span>
-          </div>
-
-          <div>
-            <h1>Contáctame aquí</h1>
-            <p>Si alguna fotografía resonó contigo, tienes en mente una colaboración creativa o simplemente quieres saludar, mi bandeja siempre está abierta.</p>
-          </div>
-          
-          <form id="contact-form">
-            <div>
-              <label for="field-name">Nombre</label>
-              <input id="field-name" name="name" type="text" required placeholder="Tu nombre" class="input-arch">
-            </div>
-            <div>
-              <label for="field-email">Correo electrónico</label>
-              <input id="field-email" name="email" type="email" required placeholder="tu@correo.com" class="input-arch">
-            </div>
-            <div>
-              <label for="field-message">Mensaje</label>
-              <textarea id="field-message" name="message" required placeholder="Cuéntame tu idea o simplemente saluda" class="input-arch"></textarea>
-            </div>
-            <div>
-              <button id="contact-submit-btn" type="submit" class="btn-arch">Enviar mensaje</button>
-            </div>
-          </form>
-        </div>
-
-      </section>
-
-    </main>
-
-    <footer>
-      <div>
-        <a href="https://instagram.com/eldeloslunares__"> Instagram @eldeloslunares__</a>
-        <button id="scroll-top-btn" type="button">Volver arriba</button>
+      <div class="mobile-drawer-footer">
+        <a href="https://instagram.com/eldeloslunares_" target="_blank" rel="noopener noreferrer" class="instagram-link">
+          @eldeloslunares_
+        </a>
+        <span class="drawer-meta">Cartagena — Santiago // 2026</span>
       </div>
-    </footer>
+    </nav>
+  </div>
 
-  </body>
+  <!-- Contenedor principal de vistas -->
+  <main id="app" class="app-main" tabindex="-1"></main>
+
+  <!-- Pie de página -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <span class="footer-copy">2026 JUAN ESPINOSA</span>
+        <span class="footer-sep" aria-hidden="true">/</span>
+        <a href="https://instagram.com/eldeloslunares_" target="_blank" rel="noopener noreferrer" class="footer-link">
+          Instagram @eldeloslunares_
+        </a>
+      </div>
+      <button type="button" class="back-to-top" id="backToTop" aria-label="Volver arriba">
+        Volver arriba
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+          <path d="M7 11.5V2.5M7 2.5L3 6.5M7 2.5L11 6.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </div>
+  </footer>
+
+  <!-- Visor Lightbox en pantalla completa con soporte táctil (swipe) -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Visor de fotografía">
+    <div class="lightbox-topbar">
+      <div class="lightbox-counter" id="lightboxCounter">01 / 04</div>
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Cerrar visor">
+        Cerrar
+      </button>
+    </div>
+
+    <div class="lightbox-stage" id="lightboxStage">
+      <button type="button" class="lightbox-nav prev" id="lightboxPrev" aria-label="Fotografía anterior">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M12.5 4.5L7 10L12.5 15.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+
+      <figure class="lightbox-figure">
+        <img src="" alt="" id="lightboxImg" />
+        <figcaption class="lightbox-caption">
+          <span class="lightbox-title" id="lightboxTitle"></span>
+          <span class="lightbox-meta" id="lightboxMeta"></span>
+        </figcaption>
+      </figure>
+
+      <button type="button" class="lightbox-nav next" id="lightboxNext" aria-label="Fotografía siguiente">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M7.5 4.5L13 10L7.5 15.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
 </html>
