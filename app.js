@@ -27,25 +27,25 @@ const PORTFOLIO_DATA = {
     cover: "./assets/img/arquitectura/arq-01.jpg",
     photos: [
       {
-        src: "./assets/img/arquitectura/arq-01.jpg",
+        src: "./assets/img/arquitectura/arq-001.jpg",
         title: "Balcones y ritmo",
         location: "Santiago, Chile",
         year: "2026"
       },
       {
-        src: "./assets/img/arquitectura/arq-02.jpg",
+        src: "./assets/img/arquitectura/arq-002.jpg",
         title: "Óculo de concreto",
         location: "Santiago, Chile",
         year: "2026"
       },
       {
-        src: "./assets/img/arquitectura/arq-03.jpg",
+        src: "./assets/img/arquitectura/arq-003.jpg",
         title: "Fachada y sombra",
         location: "Santiago, Chile",
         year: "2025"
       },
       {
-        src: "./assets/img/arquitectura/arq-04.jpg",
+        src: "./assets/img/arquitectura/arq-004.jpg",
         title: "Geometría vertical",
         location: "Santiago, Chile",
         year: "2025"
