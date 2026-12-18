@@ -24,28 +24,28 @@ const PORTFOLIO_DATA = {
     shortCode: "Serie 01",
     description:
       "Un ejercicio de observación sobre cómo dialogan las líneas, los volúmenes y las sombras. Me interesa descubrir el ritmo oculto en las edificaciones y cómo la luz del momento transforma la estructura en geometría.",
-    cover: "./assets/img/arquitectura/arq-001.jpg",
+    cover: "./assets/img/arquitectura/arq-001.webp",
     photos: [
       {
-        src: "./assets/img/arquitectura/arq-001.jpg",
+        src: "./assets/img/arquitectura/arq-001.webp",
         title: "Balcones y ritmo",
         location: "Santiago, Chile",
         year: "2026"
       },
       {
-        src: "./assets/img/arquitectura/arq-002.jpg",
+        src: "./assets/img/arquitectura/arq-002.webp",
         title: "Óculo de concreto",
         location: "Santiago, Chile",
         year: "2026"
       },
       {
-        src: "./assets/img/arquitectura/arq-003.jpg",
+        src: "./assets/img/arquitectura/arq-003.webp",
         title: "Fachada y sombra",
         location: "Santiago, Chile",
         year: "2025"
       },
       {
-        src: "./assets/img/arquitectura/arq-004.jpg",
+        src: "./assets/img/arquitectura/arq-004.webp",
         title: "Geometría vertical",
         location: "Santiago, Chile",
         year: "2025"
