@@ -24,7 +24,7 @@ const PORTFOLIO_DATA = {
     shortCode: "Serie 01",
     description:
       "Un ejercicio de observación sobre cómo dialogan las líneas, los volúmenes y las sombras. Me interesa descubrir el ritmo oculto en las edificaciones y cómo la luz del momento transforma la estructura en geometría.",
-    cover: "./assets/img/arquitectura/arq-01.jpg",
+    cover: "./assets/img/arquitectura/arq-001.jpg",
     photos: [
       {
         src: "./assets/img/arquitectura/arq-001.jpg",
